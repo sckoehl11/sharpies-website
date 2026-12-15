@@ -1,45 +1,85 @@
 ---
-const title = 'Sharpies Pizza + Cocktails';
+const title = "Sharpie's Pizza + Cocktails";
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Sharpies Pizza + Cocktails in Chicago." />
+    <meta name="description" content="Sharpie's Pizza + Cocktails in Chicago." />
     <title>{title}</title>
     <link rel="stylesheet" href="/styles/site.css" />
   </head>
   <body>
     <main class="screen">
-      <header>
-        <p class="system">SHARPIES PIZZA + COCKTAILS</p>
+      <header class="site-header">
+        <div class="brand-line">
+          <div>
+            <p class="system">SHARPIE'S</p>
+            <p class="tagline">PIZZA + COCKTAILS</p>
+          </div>
+          <img class="mascot" src="/images/sharpies-mascot.webp" alt="Sharpies alien mascot" />
+        </div>
         <p class="prompt">C:\SHARPIES\HOME&gt;</p>
       </header>
+
       <nav aria-label="Main navigation">
-        <a href="#home">[ HOME ]</a><a href="#menu">[ MENU ]</a><a href="#order">[ ORDER ]</a><a href="#pony-room">[ PONY ROOM ]</a>
+        <a href="#home">[ HOME ]</a>
+        <a href="#menu">[ MENU ]</a>
+        <a href="#order">[ ORDER ]</a>
+        <a href="#reservations">[ RESERVATIONS ]</a>
+        <a href="#pony-room">[ PONY ROOM ]</a>
       </nav>
+
       <section id="home" class="welcome">
         <p class="green">WELCOME.</p>
-        <h1>SHARPIES</h1>
-        <p class="red">PIZZA + COCKTAILS</p>
+        <h1>SHARPIE'S</h1>
+        <p class="red">DETROIT STYLE PIZZA + COCKTAILS</p>
+        <p>1721 N Elston Ave · Chicago, IL</p>
+        <p><a href="tel:+13127722368">(312) 772-2368</a> · You can text us, too.</p>
       </section>
+
       <section id="menu">
         <h2><span>01</span> MENU</h2>
-        <p>Pizza. Cocktails. That's it.</p>
-        <a href="#menu">&gt; VIEW MENU</a>
+        <p>Take a look at what we're serving.</p>
+        <a href="#menu-pages">&gt; VIEW MENU</a>
+        <div id="menu-pages" class="menu-pages">
+          <img src="/images/menu-page-1.png" alt="Sharpies menu, page 1" loading="lazy" />
+          <img src="/images/menu-page-2.png" alt="Sharpies menu, page 2" loading="lazy" />
+        </div>
       </section>
+
       <section id="order">
         <h2><span>02</span> ORDER ONLINE</h2>
-        <p>Get some pizza.</p>
-        <a href="#order">&gt; ORDER NOW</a>
+        <p>For the best prices and the most complete menu, order directly through our website.</p>
+        <p>DoorDash and Uber Eats have limited menus and may not show everything we offer.</p>
+        <a class="primary-link" href="https://sharpiespizza.square.site/?location_id=L5E2BNA6JR2WN&amp;fulfillment=PICKUP#JNLKKHCNNEETU27KXL3OWCUL" target="_blank" rel="noopener">&gt; ORDER DIRECTLY FROM SHARPIES</a>
+        <p class="small-note">If you have a delivery issue after placing an order through DoorDash or Uber Eats, please contact that delivery company directly. They handle the delivery, and we aren't able to resolve delivery-related issues from our end.</p>
+        <p><a href="https://www.doordash.com/" target="_blank" rel="noopener">DoorDash</a> · <a href="https://www.ubereats.com/" target="_blank" rel="noopener">Uber Eats</a></p>
       </section>
+
+      <section id="reservations">
+        <h2><span>03</span> RESERVATIONS</h2>
+        <p>Book a table at Sharpies.</p>
+        <div class="widget-wrap">
+          <script type="text/javascript" src="https://www.opentable.com/widget/reservation/loader?rid=1388875&amp;rid=92218&amp;type=multi&amp;theme=standard&amp;color=3&amp;dark=false&amp;iframe=true&amp;domain=com&amp;lang=en-US&amp;newtab=false&amp;ot_source=Restaurant%20website&amp;logo_pid=77924964&amp;cfe=true"></script>
+        </div>
+      </section>
+
       <section id="pony-room">
-        <h2><span>03</span> PONY ROOM</h2>
+        <h2><span>04</span> THE PONY ROOM</h2>
         <p>Private events upstairs.</p>
-        <a href="#pony-room">&gt; LEARN MORE</a>
+        <div class="widget-wrap">
+          <script type="text/javascript" src="https://www.opentable.com/widget/private-dining/loader?rid=92218&amp;type=form&amp;color=1&amp;lang=en-US&amp;headlineButtonTitle=Inquire&amp;title=Contact%20us"></script>
+        </div>
       </section>
-      <footer>END OF FILE <span>_</span></footer>
+
+      <footer>
+        <p>SHARPIE'S PIZZA + COCKTAILS</p>
+        <p>1721 N Elston Ave · Chicago, IL</p>
+        <p><a href="tel:+13127722368">(312) 772-2368</a> · Text us for a response.</p>
+        <p>END OF FILE <span>_</span></p>
+      </footer>
     </main>
   </body>
 </html>
