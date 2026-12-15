@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+:root { color-scheme: dark; --red: #f0443e; --green: #61d47d; --black: #080908; --white: #e8e8e8; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--black); color: var(--white); font-family: "Press Start 2P", "Courier New", monospace; font-size: 11px; line-height: 2.1; }
+.screen { width: min(100% - 36px, 760px); margin: 0 auto; padding: 30px 0 64px; }
+a { color: var(--green); text-decoration: none; }
+a:hover { color: var(--red); }
+header { border: 2px solid var(--green); padding: 14px 16px; }
+.system { color: var(--red); margin: 0 0 8px; font-size: 13px; line-height: 1.8; }
+.prompt { color: var(--green); margin: 0; overflow-wrap: anywhere; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 18px 0 28px; font-size: 9px; }
+.welcome { padding: 24px 0 36px; }
+.green, h2 { color: var(--green); }
+.red { color: var(--red); }
+h1 { color: var(--red); font-size: clamp(22px, 6vw, 38px); line-height: 1.5; margin: 12px 0; }
+section:not(.welcome) { border-top: 1px solid var(--green); padding: 24px 0 30px; }
+h2 { font-size: 12px; line-height: 1.9; margin: 0 0 14px; }
+h2 span { color: var(--red); }
+section p { margin: 8px 0 14px; }
+section a { display: inline-block; margin-top: 6px; }
+footer { border-top: 1px solid var(--green); padding-top: 14px; color: var(--green); font-size: 9px; }
+footer span { color: var(--red); }
+@media (max-width: 520px) { body { font-size: 9px; } .screen { width: calc(100% - 24px); padding-top: 18px; } nav { gap: 8px 12px; } }
